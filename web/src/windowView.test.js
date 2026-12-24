@@ -31,7 +31,7 @@ test('camera sits at the apartment: centre is range away horizontally at tilt, a
   assert.ok(Math.abs(c.center.altitude - 29.05) < 0.01)
   const t = windowCamera({ ...BUILDING, planHeading: 0, northOffset: 0, rangeM: 100, tiltDeg: 60, outM: 0 })
   assert.ok(Math.abs(dist(BUILDING, t.center) - 100 * Math.sin((60 * Math.PI) / 180)) < 0.5)
-  assert.ok(Math.abs(t.center.altitude - (29.05 - 100 * Math.cos((60 * Math.PI) / 180))) < 0.01)
+  assert.ok(Math.abs(t.center.altitude - Math.max(0, 29.05 - 100 * Math.cos((60 * Math.PI) / 180))) < 0.01) // altitude is clamped at ground level
 })
 
 test('outM pushes the camera out of the facade along the facing direction', () => {
