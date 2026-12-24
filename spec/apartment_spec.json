@@ -1,0 +1,781 @@
+{
+ "meta": {
+  "source": "Invented sample apartment (scripts/make_sample_apartment.py)",
+  "units": "inches",
+  "origin": "outer south-west corner; +x = plan right (east), +y = plan up (north)",
+  "extent_in": [
+   360.0,
+   300.0
+  ],
+  "ceiling_height_in": 108.0,
+  "note": "A made-up two-bedroom, one-bath apartment with round dimensions. Replace it with your own plan."
+ },
+ "assumptions": [
+  {
+   "id": "ceiling_height_in",
+   "value": 108.0,
+   "source": "sample value",
+   "adjustable": true
+  },
+  {
+   "id": "door_height_in",
+   "value": 80.0,
+   "source": "sample value",
+   "adjustable": true
+  },
+  {
+   "id": "window_sill_in",
+   "value": 30.0,
+   "source": "sample value",
+   "adjustable": true
+  },
+  {
+   "id": "window_head_in",
+   "value": 84.0,
+   "source": "sample value",
+   "adjustable": true
+  },
+  {
+   "id": "wall_thickness_exterior_in",
+   "value": 6.0,
+   "source": "sample value",
+   "adjustable": true
+  },
+  {
+   "id": "wall_thickness_interior_in",
+   "value": 4.0,
+   "source": "sample value",
+   "adjustable": true
+  }
+ ],
+ "flags": [
+  "This is an invented sample layout, not a real building.",
+  "No door is drawn on the bathroom, closet or kitchen pass-through (they are open doorways).",
+  "Edit scripts/make_sample_apartment.py and re-run it to design your own apartment."
+ ],
+ "walls": [
+  {
+   "id": "W000",
+   "category": "exterior",
+   "rect": [
+    0.0,
+    0.0,
+    60.0,
+    6.0
+   ]
+  },
+  {
+   "id": "W001",
+   "category": "exterior",
+   "rect": [
+    160.0,
+    0.0,
+    240.0,
+    6.0
+   ]
+  },
+  {
+   "id": "W002",
+   "category": "exterior",
+   "rect": [
+    320.0,
+    0.0,
+    360.0,
+    6.0
+   ]
+  },
+  {
+   "id": "W003",
+   "category": "exterior",
+   "rect": [
+    0.0,
+    294.0,
+    40.0,
+    300.0
+   ]
+  },
+  {
+   "id": "W004",
+   "category": "exterior",
+   "rect": [
+    110.0,
+    294.0,
+    260.0,
+    300.0
+   ]
+  },
+  {
+   "id": "W005",
+   "category": "exterior",
+   "rect": [
+    330.0,
+    294.0,
+    360.0,
+    300.0
+   ]
+  },
+  {
+   "id": "W006",
+   "category": "exterior",
+   "rect": [
+    0.0,
+    6.0,
+    6.0,
+    40.0
+   ]
+  },
+  {
+   "id": "W007",
+   "category": "exterior",
+   "rect": [
+    0.0,
+    120.0,
+    6.0,
+    200.0
+   ]
+  },
+  {
+   "id": "W008",
+   "category": "exterior",
+   "rect": [
+    0.0,
+    270.0,
+    6.0,
+    294.0
+   ]
+  },
+  {
+   "id": "W009",
+   "category": "exterior",
+   "rect": [
+    354.0,
+    6.0,
+    360.0,
+    110.0
+   ]
+  },
+  {
+   "id": "W010",
+   "category": "exterior",
+   "rect": [
+    354.0,
+    146.0,
+    360.0,
+    210.0
+   ]
+  },
+  {
+   "id": "W011",
+   "category": "exterior",
+   "rect": [
+    354.0,
+    260.0,
+    360.0,
+    294.0
+   ]
+  },
+  {
+   "id": "W012",
+   "category": "interior",
+   "rect": [
+    6.0,
+    172.0,
+    100.0,
+    176.0
+   ]
+  },
+  {
+   "id": "W013",
+   "category": "interior",
+   "rect": [
+    136.0,
+    172.0,
+    176.0,
+    176.0
+   ]
+  },
+  {
+   "id": "W014",
+   "category": "interior",
+   "rect": [
+    212.0,
+    172.0,
+    290.0,
+    176.0
+   ]
+  },
+  {
+   "id": "W015",
+   "category": "interior",
+   "rect": [
+    326.0,
+    172.0,
+    354.0,
+    176.0
+   ]
+  },
+  {
+   "id": "W016",
+   "category": "interior",
+   "rect": [
+    150.0,
+    176.0,
+    154.0,
+    294.0
+   ]
+  },
+  {
+   "id": "W017",
+   "category": "interior",
+   "rect": [
+    234.0,
+    176.0,
+    238.0,
+    294.0
+   ]
+  },
+  {
+   "id": "W018",
+   "category": "interior",
+   "rect": [
+    154.0,
+    250.0,
+    170.0,
+    254.0
+   ]
+  },
+  {
+   "id": "W019",
+   "category": "interior",
+   "rect": [
+    206.0,
+    250.0,
+    234.0,
+    254.0
+   ]
+  },
+  {
+   "id": "W020",
+   "category": "interior",
+   "rect": [
+    212.0,
+    6.0,
+    216.0,
+    30.0
+   ]
+  },
+  {
+   "id": "W021",
+   "category": "interior",
+   "rect": [
+    212.0,
+    90.0,
+    216.0,
+    100.0
+   ]
+  },
+  {
+   "id": "W022",
+   "category": "interior",
+   "rect": [
+    212.0,
+    100.0,
+    354.0,
+    104.0
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "COL_A",
+   "center": [
+    26,
+    27
+   ],
+   "radius": 9.0
+  },
+  {
+   "id": "COL_B",
+   "center": [
+    190,
+    27
+   ],
+   "radius": 9.0
+  }
+ ],
+ "rooms": [
+  {
+   "id": "LIVING",
+   "name": "Living / Dining",
+   "printed_label": null,
+   "area_sqft": 237.47,
+   "rects": [
+    [
+     6.0,
+     6.0,
+     212.0,
+     172.0
+    ]
+   ]
+  },
+  {
+   "id": "KITCHEN",
+   "name": "Kitchen",
+   "printed_label": null,
+   "area_sqft": 90.08,
+   "rects": [
+    [
+     216.0,
+     6.0,
+     354.0,
+     100.0
+    ]
+   ]
+  },
+  {
+   "id": "FOYER",
+   "name": "Entry",
+   "printed_label": null,
+   "area_sqft": 67.06,
+   "rects": [
+    [
+     212.0,
+     104.0,
+     354.0,
+     172.0
+    ]
+   ]
+  },
+  {
+   "id": "BED1",
+   "name": "Bedroom #1",
+   "printed_label": null,
+   "area_sqft": 118.0,
+   "rects": [
+    [
+     6.0,
+     176.0,
+     150.0,
+     294.0
+    ]
+   ]
+  },
+  {
+   "id": "BATH",
+   "name": "Bathroom",
+   "printed_label": null,
+   "area_sqft": 41.11,
+   "rects": [
+    [
+     154.0,
+     176.0,
+     234.0,
+     250.0
+    ]
+   ]
+  },
+  {
+   "id": "CL1",
+   "name": "Closet",
+   "printed_label": null,
+   "area_sqft": 22.22,
+   "rects": [
+    [
+     154.0,
+     254.0,
+     234.0,
+     294.0
+    ]
+   ]
+  },
+  {
+   "id": "BED2",
+   "name": "Bedroom #2",
+   "printed_label": null,
+   "area_sqft": 95.06,
+   "rects": [
+    [
+     238.0,
+     176.0,
+     354.0,
+     294.0
+    ]
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "id": "D_ENTRY",
+   "name": "Entry door",
+   "wall_axis": "y",
+   "hinge": [
+    357,
+    146
+   ],
+   "closed_end": [
+    357,
+    110
+   ],
+   "open_end": [
+    321,
+    146
+   ],
+   "opening": [
+    354.0,
+    110.0,
+    360.0,
+    146.0
+   ],
+   "width": 36.0,
+   "height": 80.0,
+   "thickness": 1.75,
+   "swing_deg": 90
+  },
+  {
+   "id": "D_BED1",
+   "name": "Bedroom #1 door",
+   "wall_axis": "x",
+   "hinge": [
+    136,
+    174
+   ],
+   "closed_end": [
+    100,
+    174
+   ],
+   "open_end": [
+    136,
+    210
+   ],
+   "opening": [
+    100.0,
+    172.0,
+    136.0,
+    176.0
+   ],
+   "width": 36.0,
+   "height": 80.0,
+   "thickness": 1.75,
+   "swing_deg": 90
+  },
+  {
+   "id": "D_BED2",
+   "name": "Bedroom #2 door",
+   "wall_axis": "x",
+   "hinge": [
+    326,
+    174
+   ],
+   "closed_end": [
+    290,
+    174
+   ],
+   "open_end": [
+    326,
+    210
+   ],
+   "opening": [
+    290.0,
+    172.0,
+    326.0,
+    176.0
+   ],
+   "width": 36.0,
+   "height": 80.0,
+   "thickness": 1.75,
+   "swing_deg": 90
+  }
+ ],
+ "openings": [
+  {
+   "id": "O_BATH",
+   "name": "Bathroom doorway",
+   "line": [
+    [
+     176,
+     174
+    ],
+    [
+     212,
+     174
+    ]
+   ],
+   "width": 36
+  },
+  {
+   "id": "O_CL1",
+   "name": "Closet opening",
+   "line": [
+    [
+     170,
+     252
+    ],
+    [
+     206,
+     252
+    ]
+   ],
+   "width": 36
+  },
+  {
+   "id": "O_KIT",
+   "name": "Kitchen pass-through",
+   "line": [
+    [
+     214,
+     30
+    ],
+    [
+     214,
+     90
+    ]
+   ],
+   "width": 60
+  }
+ ],
+ "windows": [
+  {
+   "id": "W_LIV_S",
+   "side": "south",
+   "rect": [
+    60.0,
+    0.0,
+    160.0,
+    6.0
+   ],
+   "mullions": [
+    93,
+    127
+   ]
+  },
+  {
+   "id": "W_KIT_S",
+   "side": "south",
+   "rect": [
+    240.0,
+    0.0,
+    320.0,
+    6.0
+   ],
+   "mullions": [
+    280
+   ]
+  },
+  {
+   "id": "W_LIV_W",
+   "side": "west",
+   "rect": [
+    0.0,
+    40.0,
+    6.0,
+    120.0
+   ],
+   "mullions": [
+    80
+   ]
+  },
+  {
+   "id": "W_BED1_W",
+   "side": "west",
+   "rect": [
+    0.0,
+    200.0,
+    6.0,
+    270.0
+   ],
+   "mullions": [
+    235
+   ]
+  },
+  {
+   "id": "W_BED1_N",
+   "side": "north",
+   "rect": [
+    40.0,
+    294.0,
+    110.0,
+    300.0
+   ],
+   "mullions": [
+    75
+   ]
+  },
+  {
+   "id": "W_BED2_N",
+   "side": "north",
+   "rect": [
+    260.0,
+    294.0,
+    330.0,
+    300.0
+   ],
+   "mullions": [
+    295
+   ]
+  },
+  {
+   "id": "W_BED2_E",
+   "side": "east",
+   "rect": [
+    354.0,
+    210.0,
+    360.0,
+    260.0
+   ],
+   "mullions": [
+    235
+   ]
+  }
+ ],
+ "fixtures": [
+  {
+   "id": "K_BASE_W",
+   "kind": "kitchen_base",
+   "room": "KITCHEN",
+   "rect": [
+    220.0,
+    76.0,
+    260.0,
+    100.0
+   ],
+   "height": 36,
+   "note": "base cabinet"
+  },
+  {
+   "id": "K_RANGE",
+   "kind": "range",
+   "room": "KITCHEN",
+   "rect": [
+    260.0,
+    76.0,
+    290.0,
+    100.0
+   ],
+   "height": 36,
+   "note": "range"
+  },
+  {
+   "id": "K_SINK",
+   "kind": "sink",
+   "room": "KITCHEN",
+   "rect": [
+    290.0,
+    76.0,
+    326.0,
+    100.0
+   ],
+   "height": 36,
+   "note": "sink base"
+  },
+  {
+   "id": "K_DW",
+   "kind": "dishwasher",
+   "room": "KITCHEN",
+   "rect": [
+    326.0,
+    76.0,
+    350.0,
+    100.0
+   ],
+   "height": 36,
+   "note": "dishwasher"
+  },
+  {
+   "id": "K_REF",
+   "kind": "refrigerator",
+   "room": "KITCHEN",
+   "rect": [
+    322.0,
+    10.0,
+    350.0,
+    38.0
+   ],
+   "height": 70,
+   "note": "refrigerator"
+  },
+  {
+   "id": "B_TUB",
+   "kind": "bathtub",
+   "room": "BATH",
+   "rect": [
+    158.0,
+    190.0,
+    188.0,
+    248.0
+   ],
+   "height": 18,
+   "note": "tub"
+  },
+  {
+   "id": "B_WC",
+   "kind": "toilet",
+   "room": "BATH",
+   "rect": [
+    210.0,
+    200.0,
+    230.0,
+    220.0
+   ],
+   "height": 30,
+   "note": "toilet"
+  },
+  {
+   "id": "B_VAN",
+   "kind": "vanity",
+   "room": "BATH",
+   "rect": [
+    192.0,
+    230.0,
+    230.0,
+    248.0
+   ],
+   "height": 34,
+   "note": "vanity"
+  },
+  {
+   "id": "CL_1",
+   "kind": "closet_shelf",
+   "room": "CL1",
+   "rect": [
+    158.0,
+    288.0,
+    230.0,
+    294.0
+   ],
+   "height": 72,
+   "note": "closet shelf"
+  }
+ ],
+ "validation": [
+  {
+   "check": "Living / Dining width",
+   "printed_in": 206,
+   "measured_in": 206.0,
+   "error_pct": 0.0
+  },
+  {
+   "check": "Kitchen width",
+   "printed_in": 138,
+   "measured_in": 138.0,
+   "error_pct": 0.0
+  },
+  {
+   "check": "Entry width",
+   "printed_in": 142,
+   "measured_in": 142.0,
+   "error_pct": 0.0
+  },
+  {
+   "check": "Bedroom #1 width",
+   "printed_in": 144,
+   "measured_in": 144.0,
+   "error_pct": 0.0
+  },
+  {
+   "check": "Bedroom #2 width",
+   "printed_in": 116,
+   "measured_in": 116.0,
+   "error_pct": 0.0
+  }
+ ]
+}

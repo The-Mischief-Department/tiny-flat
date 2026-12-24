@@ -1,0 +1,16 @@
+{
+  "name": "apartment-twin-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^4.22.3",
+    "jose": "^6.2.18",
+    "zod": "^4.6.7"
+  }
+}

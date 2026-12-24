@@ -1,0 +1,248 @@
+{
+ "_comment": "Dimensions in inches. w = along local x, d = along local y, h = height. Local +y is the BACK of the piece (headboard side); front faces local -y. Rotation 0 faces south (plan down).",
+ "items": [
+  {
+   "id": "bed_twin",
+   "name": "Twin bed",
+   "category": "Beds",
+   "kind": "bed",
+   "w": 39,
+   "d": 75,
+   "h": 24,
+   "color": "#8a6f57"
+  },
+  {
+   "id": "bed_full",
+   "name": "Full bed",
+   "category": "Beds",
+   "kind": "bed",
+   "w": 54,
+   "d": 75,
+   "h": 24,
+   "color": "#8a6f57"
+  },
+  {
+   "id": "bed_queen",
+   "name": "Queen bed",
+   "category": "Beds",
+   "kind": "bed",
+   "w": 60,
+   "d": 80,
+   "h": 24,
+   "color": "#8a6f57"
+  },
+  {
+   "id": "bed_king",
+   "name": "King bed",
+   "category": "Beds",
+   "kind": "bed",
+   "w": 76,
+   "d": 80,
+   "h": 24,
+   "color": "#8a6f57"
+  },
+  {
+   "id": "daybed_corner",
+   "name": "Corner daybed, full (Wayfair W122535976)",
+   "category": "Beds",
+   "kind": "bed",
+   "w": 62.2,
+   "d": 83.3,
+   "h": 32.2,
+   "color": "#2b2b2b"
+  },
+  {
+   "id": "nightstand",
+   "name": "Nightstand",
+   "category": "Storage",
+   "kind": "cabinet",
+   "w": 20,
+   "d": 16,
+   "h": 24,
+   "color": "#b08d6a"
+  },
+  {
+   "id": "desk_48",
+   "name": "Desk 48",
+   "category": "Desks",
+   "kind": "desk",
+   "w": 48,
+   "d": 24,
+   "h": 30,
+   "color": "#c8b79c"
+  },
+  {
+   "id": "desk_60",
+   "name": "Desk 60",
+   "category": "Desks",
+   "kind": "desk",
+   "w": 60,
+   "d": 30,
+   "h": 30,
+   "color": "#c8b79c"
+  },
+  {
+   "id": "sofa_L",
+   "name": "L-shaped sectional",
+   "category": "Couches",
+   "kind": "sectional",
+   "shape": "L",
+   "w": 104,
+   "d": 84,
+   "h": 34,
+   "arm": 36,
+   "color": "#5f7a8a"
+  },
+  {
+   "id": "sofa_3",
+   "name": "Sofa (3-seat)",
+   "category": "Couches",
+   "kind": "sofa",
+   "w": 84,
+   "d": 36,
+   "h": 34,
+   "color": "#5f7a8a"
+  },
+  {
+   "id": "loveseat",
+   "name": "Loveseat",
+   "category": "Couches",
+   "kind": "sofa",
+   "w": 58,
+   "d": 34,
+   "h": 34,
+   "color": "#6d8a78"
+  },
+  {
+   "id": "armchair",
+   "name": "Armchair",
+   "category": "Chairs",
+   "kind": "armchair",
+   "w": 32,
+   "d": 34,
+   "h": 34,
+   "color": "#a0735a"
+  },
+  {
+   "id": "chair_dining",
+   "name": "Dining chair",
+   "category": "Chairs",
+   "kind": "chair",
+   "w": 18,
+   "d": 20,
+   "h": 34,
+   "color": "#6b5a4a"
+  },
+  {
+   "id": "chair_desk",
+   "name": "Desk chair",
+   "category": "Chairs",
+   "kind": "chair",
+   "w": 24,
+   "d": 24,
+   "h": 36,
+   "color": "#3d4a55"
+  },
+  {
+   "id": "table_dining",
+   "name": "Dining table",
+   "category": "Tables",
+   "kind": "table",
+   "w": 60,
+   "d": 36,
+   "h": 30,
+   "color": "#b08d6a"
+  },
+  {
+   "id": "table_coffee",
+   "name": "Coffee table",
+   "category": "Tables",
+   "kind": "table",
+   "w": 48,
+   "d": 24,
+   "h": 18,
+   "color": "#9a7b5a"
+  },
+  {
+   "id": "table_side",
+   "name": "Side table",
+   "category": "Tables",
+   "kind": "table",
+   "w": 20,
+   "d": 20,
+   "h": 24,
+   "color": "#9a7b5a"
+  },
+  {
+   "id": "shelf_tall",
+   "name": "Bookshelf (tall)",
+   "category": "Shelving",
+   "kind": "shelf",
+   "w": 36,
+   "d": 12,
+   "h": 72,
+   "color": "#8c7355"
+  },
+  {
+   "id": "shelf_low",
+   "name": "Low shelf",
+   "category": "Shelving",
+   "kind": "shelf",
+   "w": 48,
+   "d": 14,
+   "h": 30,
+   "color": "#8c7355"
+  },
+  {
+   "id": "dresser",
+   "name": "Dresser",
+   "category": "Storage",
+   "kind": "cabinet",
+   "w": 60,
+   "d": 18,
+   "h": 32,
+   "color": "#b08d6a"
+  },
+  {
+   "id": "wardrobe",
+   "name": "Wardrobe",
+   "category": "Storage",
+   "kind": "cabinet",
+   "w": 36,
+   "d": 24,
+   "h": 72,
+   "color": "#a58a6b"
+  },
+  {
+   "id": "tv_stand",
+   "name": "TV stand",
+   "category": "Storage",
+   "kind": "cabinet",
+   "w": 60,
+   "d": 16,
+   "h": 24,
+   "color": "#6b5a4a"
+  },
+  {
+   "id": "storage_cube",
+   "name": "Storage cube",
+   "category": "Storage",
+   "kind": "cabinet",
+   "w": 16,
+   "d": 16,
+   "h": 16,
+   "color": "#c0a77f"
+  },
+  {
+   "id": "tv_wall",
+   "name": "TV 50\" (wall-mounted)",
+   "category": "Electronics",
+   "kind": "tv",
+   "w": 44,
+   "d": 2,
+   "h": 25.5,
+   "elev": 36,
+   "color": "#15171a"
+  }
+ ]
+}

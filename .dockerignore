@@ -1,0 +1,10 @@
+.git
+**/node_modules
+**/dist
+data
+out
+work
+.venv
+*.blend
+*.blend1
+*.pdf

@@ -1,0 +1,119 @@
+{
+ "_comment": "Starting furniture arrangement. x,y = footprint centre in inches (spec origin), rot = degrees CCW. Edit in the web app and export to replace.",
+ "items": [
+  {
+   "cat": "bed_full",
+   "x": 88,
+   "y": 256,
+   "rot": 0
+  },
+  {
+   "cat": "nightstand",
+   "x": 126,
+   "y": 285.5,
+   "rot": 0
+  },
+  {
+   "cat": "desk_48",
+   "x": 18.6,
+   "y": 222,
+   "rot": 90
+  },
+  {
+   "cat": "chair_desk",
+   "x": 44,
+   "y": 222,
+   "rot": 270
+  },
+  {
+   "cat": "dresser",
+   "x": 60,
+   "y": 185.5,
+   "rot": 180
+  },
+  {
+   "cat": "sofa_3",
+   "x": 110,
+   "y": 153.5,
+   "rot": 0
+  },
+  {
+   "cat": "table_coffee",
+   "x": 110,
+   "y": 110,
+   "rot": 0
+  },
+  {
+   "cat": "armchair",
+   "x": 40,
+   "y": 120,
+   "rot": 0
+  },
+  {
+   "cat": "tv_stand",
+   "x": 110,
+   "y": 14.5,
+   "rot": 180
+  },
+  {
+   "cat": "shelf_tall",
+   "x": 12.5,
+   "y": 150,
+   "rot": 90
+  },
+  {
+   "cat": "table_dining",
+   "x": 170,
+   "y": 60,
+   "rot": 0
+  },
+  {
+   "cat": "chair_dining",
+   "x": 155,
+   "y": 89,
+   "rot": 0
+  },
+  {
+   "cat": "chair_dining",
+   "x": 185,
+   "y": 89,
+   "rot": 0
+  },
+  {
+   "cat": "table_side",
+   "x": 300,
+   "y": 160,
+   "rot": 0
+  },
+  {
+   "cat": "bed_queen",
+   "x": 313.5,
+   "y": 245,
+   "rot": 270
+  },
+  {
+   "cat": "nightstand",
+   "x": 340,
+   "y": 285.5,
+   "rot": 0
+  },
+  {
+   "cat": "wardrobe",
+   "x": 250.5,
+   "y": 270,
+   "rot": 90
+  },
+  {
+   "cat": "desk_48",
+   "x": 263,
+   "y": 188.5,
+   "rot": 180
+  },
+  {
+   "cat": "chair_desk",
+   "x": 260,
+   "y": 214,
+   "rot": 180
+  }
+ ]
+}

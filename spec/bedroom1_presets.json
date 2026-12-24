@@ -1,0 +1,110 @@
+{
+ "_comment": "Bedroom #1 arrangements. Items are plan inches (x,y centre, rot deg CCW). Applied by the app's Bedroom #1 selector.",
+ "zone": [
+  6,
+  172,
+  154,
+  300
+ ],
+ "presets": [
+  {
+   "id": "north",
+   "name": "A \u00b7 Headboard on the north wall",
+   "description": "Bed under the north window, desk on the west wall.",
+   "items": [
+    {
+     "cat": "bed_full",
+     "x": 88,
+     "y": 256,
+     "rot": 0
+    },
+    {
+     "cat": "nightstand",
+     "x": 126,
+     "y": 285.5,
+     "rot": 0
+    },
+    {
+     "cat": "desk_48",
+     "x": 18.6,
+     "y": 222,
+     "rot": 90
+    },
+    {
+     "cat": "chair_desk",
+     "x": 44,
+     "y": 222,
+     "rot": 270
+    },
+    {
+     "cat": "dresser",
+     "x": 60,
+     "y": 185.5,
+     "rot": 180
+    }
+   ]
+  },
+  {
+   "id": "west",
+   "name": "B \u00b7 Headboard on the west wall",
+   "description": "Bed along the west wall, desk under the north window.",
+   "items": [
+    {
+     "cat": "bed_full",
+     "x": 44,
+     "y": 230,
+     "rot": 90
+    },
+    {
+     "cat": "nightstand",
+     "x": 14.5,
+     "y": 270,
+     "rot": 90
+    },
+    {
+     "cat": "desk_48",
+     "x": 80,
+     "y": 281.5,
+     "rot": 0
+    },
+    {
+     "cat": "chair_desk",
+     "x": 96,
+     "y": 256,
+     "rot": 180
+    }
+   ]
+  },
+  {
+   "id": "compact",
+   "name": "C \u00b7 Compact",
+   "description": "Twin bed on the north wall, shelf and chair by the window.",
+   "items": [
+    {
+     "cat": "bed_twin",
+     "x": 26,
+     "y": 256,
+     "rot": 0
+    },
+    {
+     "cat": "nightstand",
+     "x": 58,
+     "y": 285.5,
+     "rot": 0
+    },
+    {
+     "cat": "shelf_tall",
+     "x": 100,
+     "y": 287.5,
+     "rot": 0
+    },
+    {
+     "cat": "chair_desk",
+     "x": 100,
+     "y": 240,
+     "rot": 90
+    }
+   ]
+  }
+ ]
+}
