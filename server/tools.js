@@ -20,7 +20,7 @@ const bbox = (rects) => rects.reduce((b, r) => [Math.min(b[0], r[0]), Math.min(b
 const r1 = (v) => Math.round(v * 10) / 10
 
 export function buildServer({ store, world, spec, builtin }) {
-  const server = new McpServer({ name: 'apartment-twin', version: '1.0.0' })
+  const server = new McpServer({ name: 'tiny-flat', version: '1.0.0' })
   const catalog = () => ({ ...builtin, ...store.state.custom })
   const findItem = (uid) => store.state.items.find((i) => i.uid === uid)
   const lockedMsg = (it) => `'${it.name}' (${it.uid}) is locked; unlock it first with update_item { uid, locked: false }`

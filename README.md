@@ -1,4 +1,4 @@
-# Apartment twin
+# Tiny Flat
 
 A browser-based 3D "digital twin" of an apartment: walk through it, drag furniture around with collision rules (walls,
 windows, columns, fixtures, door swings), save layouts, and let an AI assistant rearrange the furniture over **MCP**.

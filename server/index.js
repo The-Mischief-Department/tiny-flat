@@ -86,7 +86,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const { app, store } = createApp({ webDir, dataDir: process.env.DATA_DIR || path.join(here, '..', 'data'), verify, mapsKey: process.env.GOOGLE_MAPS_API_KEY || null })
   const port = Number(process.env.PORT || 8080)
-  const srv = app.listen(port, () => console.log(`apartment-twin on :${port} (access verification ${verify ? 'ON' : 'OFF (dev)'}, rev ${store.state.rev})`))
+  const srv = app.listen(port, () => console.log(`tiny-flat on :${port} (access verification ${verify ? 'ON' : 'OFF (dev)'}, rev ${store.state.rev})`))
   const bye = () => { store.flush(); srv.close(() => process.exit(0)) }
   process.on('SIGTERM', bye)
   process.on('SIGINT', bye)

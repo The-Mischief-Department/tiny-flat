@@ -1,4 +1,6 @@
-# Getting started: Apartment twin
+# Getting started: Tiny Flat
+
+*Tiny Flat was formerly called `apartment-twin`; the repository is now `tiny-flat` (the old GitHub URL redirects). Environment variable prefixes, API paths and Python package names keep their original names.*
 
 ## 1. What you need
 
@@ -13,8 +15,8 @@
 ## 2. Run the viewer
 
 ```bash
-git clone https://github.com/The-Mischief-Department/apartment-twin.git
-cd apartment-twin/web
+git clone https://github.com/The-Mischief-Department/tiny-flat.git
+cd tiny-flat/web
 npm ci
 npm test               # geometry + window-view unit tests
 npm run dev            # http://127.0.0.1:5173 (layout is saved in this browser only)
@@ -86,8 +88,8 @@ The script validates that the default furniture fits before writing anything. If
 ## 6. Docker
 
 ```bash
-docker build -t apartment-twin:local .
-docker run --rm -p 8080:8080 -e NODE_ENV=development -v apartment-data:/data apartment-twin:local
+docker build -t tiny-flat:local .
+docker run --rm -p 8080:8080 -e NODE_ENV=development -v apartment-data:/data tiny-flat:local
 ```
 
 The image sets `NODE_ENV=production`. In production the server **refuses to start** without `CF_ACCESS_TEAM_DOMAIN` and
@@ -96,15 +98,15 @@ pass `-e NODE_ENV=development` as above (no login).
 
 ## 7. Build and publish your own image
 
-The manifest references `ghcr.io/the-mischief-department/apartment-twin:v0.3.4`, which **does not exist until you build it**.
+The manifest references `ghcr.io/the-mischief-department/tiny-flat:v0.3.4`, which **does not exist until you build it**.
 
 ```bash
 docker login ghcr.io -u <your-github-user>        # token with write:packages
-docker buildx build --platform linux/amd64,linux/arm64 -t ghcr.io/<you>/apartment-twin:v0.1.0 --push .
+docker buildx build --platform linux/amd64,linux/arm64 -t ghcr.io/<you>/tiny-flat:v0.1.0 --push .
 ```
 
 Or fork the repository and push a tag (`git tag v0.1.0 && git push origin v0.1.0`): `.github/workflows/build-image.yml` runs the
-tests and pushes `ghcr.io/<owner>/apartment-twin:<tag>`. Make the package public or create a pull secret, then edit `image:` in
+tests and pushes `ghcr.io/<owner>/tiny-flat:<tag>`. Make the package public or create a pull secret, then edit `image:` in
 `deploy/k8s/apartment.yaml`.
 
 ## 8. Deploy to k3s / Kubernetes

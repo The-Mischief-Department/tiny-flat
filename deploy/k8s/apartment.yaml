@@ -51,7 +51,7 @@ spec:
           volumeMounts: [{name: data, mountPath: /data}]
       containers:
         - name: apartment
-          image: ghcr.io/the-mischief-department/apartment-twin:v0.3.4
+          image: ghcr.io/the-mischief-department/tiny-flat:v0.3.4
           ports: [{name: http, containerPort: 8080}]
           env:
             - {name: CF_ACCESS_TEAM_DOMAIN, value: example.cloudflareaccess.com}

@@ -1,4 +1,4 @@
-# Test, then build the image (amd64 + arm64) and push it to ghcr.io/<owner>/apartment-twin.
+# Test, then build the image (amd64 + arm64) and push it to ghcr.io/<owner>/tiny-flat.
 # Run:  gh workflow run build-image.yml -f tag=v0.1.0      (or push a v* tag)
 name: Build image
 
@@ -48,6 +48,6 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ghcr.io/${{ steps.o.outputs.owner }}/apartment-twin:${{ inputs.tag || github.ref_name }}
+          tags: ghcr.io/${{ steps.o.outputs.owner }}/tiny-flat:${{ inputs.tag || github.ref_name }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
