@@ -1,0 +1,30 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate the sample apartment (must be reproducible and collision-free)
+        run: |
+          python3 scripts/make_sample_apartment.py
+          git diff --exit-code -- spec web/public/apartment_spec.json web/public/default_layout.json web/public/bedroom1_presets.json
+      - run: npm ci
+        working-directory: web
+      - run: npm test
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+      - run: npm ci
+        working-directory: server
+      - run: npm test
+        working-directory: server
